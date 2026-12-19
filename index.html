@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101418">
+  <title>Aryan Mishra | AI Software Engineer</title>
+  <meta name="description" content="Aryan Mishra builds AI-powered software, backend APIs and evaluation pipelines. Open to a six-month remote AI engineering internship.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aryan Mishra | AI Software Engineer">
+  <meta property="og:description" content="AI products, backend engineering and LLM evaluation. Open to remote internships.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Aryan Mishra | AI Software Engineer">
+  <meta name="twitter:description" content="AI products, backend engineering and LLM evaluation.">
+  <!-- Canonical placeholder: add a canonical link when the public URL is known. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101418'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='monospace' font-size='28' fill='%237ce3c3'%3EAM%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aryan Mishra","jobTitle":"AI Software Engineer","email":"mailto:aryanwork494@gmail.com","sameAs":["https://github.com/aryan-494","https://www.linkedin.com/in/aryan494/","https://leetcode.com/u/aryan-494/"]}</script>
+  <style>
+    /* Variables */
+    :root {
+      color-scheme: dark;
+      --bg:#101418; --surface:#171d22; --raised:#1d252b; --text:#edf2f4;
+      --muted:#aebbc3; --line:#344149; --accent:#7ce3c3; --ink:#10231d;
+      --space:8px; --radius:12px; --small:6px; --max:1120px;
+      --mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
+      --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    }
+    :root[data-theme="light"] {
+      color-scheme:light; --bg:#f5f7f7; --surface:#fff; --raised:#eaf0ef;
+      --text:#172126; --muted:#475860; --line:#c5d0d2; --accent:#00664e; --ink:#fff;
+    }
+    /* Base */
+    *,*::before,*::after { box-sizing:border-box }
+    html { scroll-padding-top:88px }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 var(--sans) }
+    h1,h2,h3,h4,p { margin:0 }
+    h1,h2,h3,h4 { line-height:1.2; letter-spacing:-.025em }
+    h1 { font-size:clamp(2.35rem,6vw,4.5rem); font-weight:720; letter-spacing:-.055em }
+    h2 { font-size:clamp(1.65rem,3vw,2.3rem) }
+    h3 { font-size:clamp(1.25rem,2.2vw,1.7rem) }
+    h4 { font-size:1rem }
+    a { color:inherit; text-underline-offset:3px }
+    button { font:inherit; color:inherit; cursor:pointer }
+    button,a,summary { -webkit-tap-highlight-color:transparent }
+    :focus-visible { outline:3px solid var(--accent); outline-offset:3px }
+    svg { display:block; width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+    [hidden] { display:none!important }
+    /* Layout */
+    .wrap { width:min(var(--max),calc(100% - 32px)); margin-inline:auto }
+    .site-header { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line) }
+    .nav-row { min-height:64px; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap }
+    .brand { font-weight:720; text-decoration:none; letter-spacing:-.04em; font-size:1.15rem; white-space:nowrap }
+    .nav-links { display:flex; gap:4px; align-items:center }
+    .nav-links a { display:flex; align-items:center; min-height:44px; padding:0 10px; text-decoration:none; color:var(--muted); font-size:.9rem; border-radius:var(--small) }
+    .nav-links a[aria-current="location"],.nav-links a:hover { color:var(--accent); background:var(--raised) }
+    .nav-actions,.actions,.socials,.tags { display:flex; flex-wrap:wrap; align-items:center; gap:8px }
+    .hero { margin-block:24px 48px; padding:clamp(20px,4vw,40px); border:1px solid var(--line); border-radius:var(--radius); background:var(--surface) }
+    .hero-top { display:flex; align-items:center; gap:16px; margin-bottom:16px }
+    .avatar { width:56px; height:56px; flex:none; display:grid; place-items:center; border:1px solid var(--accent); border-radius:var(--radius); color:var(--accent); font:600 1.3rem var(--mono) }
+    .hero-title { font-size:clamp(1.05rem,2.4vw,1.5rem); font-weight:600; margin-top:8px }
+    .pitch { color:var(--muted); max-width:66ch; margin-block:12px 16px }
+    .hero-bottom { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; align-items:center; margin-top:20px }
+    .section { margin-block:48px; scroll-margin-top:12px }
+    .section-head { display:flex; align-items:baseline; gap:12px; margin-bottom:16px }
+    .project-list,.skill-grid { display:grid; gap:16px }
+    .card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:clamp(16px,3vw,32px); min-width:0 }
+    .featured { border-top:3px solid var(--accent) }
+    .project-heading { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center; margin-bottom:12px }
+    .blocks { display:grid; gap:16px; margin-block:20px }
+    .blocks > div { min-width:0; border-top:1px solid var(--line); padding-top:12px }
+    .blocks ul,.timeline ul { margin:8px 0 0; padding-left:20px }
+    li + li { margin-top:6px }
+    .split { display:grid; gap:16px }
+    .skill-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)) }
+    .skill-group { padding:16px }
+    .timeline { border-left:2px solid var(--accent); padding-left:20px }
+    /* Components */
+    .eyebrow,.label,.tag,.status { font-family:var(--mono); font-size:.8rem }
+    .eyebrow,.label { color:var(--accent); font-weight:600 }
+    .label { display:block; margin-bottom:8px; text-transform:uppercase; letter-spacing:.07em }
+    .muted { color:var(--muted) }
+    .status { color:var(--accent); display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:999px; padding:6px 12px }
+    .status::before { content:""; width:8px; height:8px; background:var(--accent); border-radius:50%; flex:none }
+    .tag { padding:4px 9px; border:1px solid var(--line); border-radius:var(--small); background:var(--raised); color:var(--text); overflow-wrap:anywhere }
+    .btn,.icon-btn { display:inline-flex; justify-content:center; align-items:center; min-height:44px; border:1px solid var(--line); background:var(--surface); border-radius:var(--small); text-decoration:none; font-weight:600; gap:8px }
+    .btn { padding:8px 16px; font-size:.93rem }
+    .icon-btn { width:44px; padding:0; flex:none }
+    .primary { background:var(--accent); border-color:var(--accent); color:var(--ink) }
+    .btn:hover,.icon-btn:hover { border-color:var(--accent) }
+    details { border-top:1px solid var(--line); margin-top:16px; padding-top:8px }
+    summary { min-height:44px; display:list-item; align-content:center; cursor:pointer; font-weight:600; color:var(--accent) }
+    details p { color:var(--muted); padding-bottom:8px }
+    .skip { position:fixed; top:8px; left:8px; z-index:10; transform:translateY(-160%); background:var(--surface); padding:8px 16px }
+    .skip:focus { transform:none }
+    .toast { position:fixed; bottom:16px; right:16px; padding:12px 16px; background:var(--raised); border:1px solid var(--line); border-radius:var(--small); z-index:6 }
+    footer { border-top:1px solid var(--line); padding:20px 0; color:var(--muted); font-size:.85rem }
+    .footer-row { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px }
+    /* Utilities and responsive behavior */
+    .mt { margin-top:12px }
+    @media (max-width:767px) {
+      .nav-links { display:none; order:3; flex-basis:100%; padding-bottom:8px; flex-direction:column; align-items:stretch }
+      .nav-links.open { display:flex }
+      .hero-top { align-items:flex-start }
+    }
+    @media (min-width:768px) {
+      .wrap { width:min(var(--max),calc(100% - 64px)) }
+      .menu-toggle { display:none }
+      .hero { margin-top:32px }
+      .blocks { grid-template-columns:repeat(3,minmax(0,1fr)) }
+      .split { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      html { scroll-behavior:smooth }
+      .btn,.icon-btn,.card { transition:border-color .18s ease }
+      .card:hover { border-color:var(--accent) }
+      .reveal { animation:appear .35s ease both }
+      @keyframes appear { from { opacity:.65 } to { opacity:1 } }
+    }
+    @media print {
+      :root,:root[data-theme="light"] { color-scheme:light; --bg:white; --surface:white; --raised:white; --text:black; --muted:#333; --line:#aaa; --accent:#174d40; --ink:black }
+      body { font-size:8pt; line-height:1.25 }
+      .site-header,.actions,.socials,.skip,.toast,details,footer,.status,.avatar,.blocks { display:none!important }
+      .wrap { width:100% }
+      .hero,.section { margin:6px 0; padding:0 }
+      .card { padding:6px; break-inside:avoid }
+      .section-head,.project-heading,.hero-top { margin-bottom:4px }
+      .project-list,.skill-grid,.split { gap:4px }
+      .split { grid-template-columns:repeat(2,minmax(0,1fr)) }
+      .skill-grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
+      .tag { padding:0 3px; font-size:7pt }
+      .tags { gap:3px }
+      .mt,.pitch { margin-top:4px; margin-bottom:4px }
+      h1 { font-size:24pt } h2 { font-size:15pt } h3 { font-size:12pt }
+      @page { margin:10mm }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav-row" aria-label="Main navigation">
+      <a class="brand" href="#top">Aryan Mishra</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Switch color theme" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="hero-top"><div class="avatar" aria-hidden="true">AM</div><span class="status">Open to AI engineering internships, remote</span></div>
+      <h1 id="hero-name">Aryan Mishra</h1>
+      <p class="hero-title">AI Software Engineer <span class="muted">(React, TypeScript, Node.js, RAG, LLM Evals)</span></p>
+      <p class="pitch">I build AI-powered products with practical backend experience and a focus on evaluating what ships.</p>
+      <p class="muted">Gwalior, MP, India · Available for full-time remote work</p>
+      <div class="tags mt"><span class="tag">AI products</span><span class="tag">Backend</span><span class="tag">Evals</span></div>
+      <div class="hero-bottom">
+        <div class="actions"><a class="btn primary" href="#projects">View Projects</a>
+          <!-- TODO: add Aryan_Mishra_Resume.pdf and enable the download link. -->
+          <a class="btn" href="./Aryan_Mishra_Resume.pdf" download hidden>Download Resume</a>
+          <a class="btn" href="mailto:aryanwork494@gmail.com">Email Me</a>
+        </div>
+        <div class="socials" id="hero-socials" aria-label="Social links"></div>
+      </div>
+    </section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head"><span class="eyebrow">01 /</span><h2 id="projects-title">Projects</h2></div>
+      <div class="project-list" id="project-list"></div>
+      <noscript><p>Projects require JavaScript to display.</p></noscript>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-head"><span class="eyebrow">02 /</span><h2 id="about-title">About</h2></div>
+      <div class="card"><p>I build end-to-end AI products, from React and TypeScript interfaces with streaming and citations to Node.js APIs, RAG pipelines, agents and quality evals.</p>
+        <ul><li>Final-year B.Tech student moving from Electrical Engineering into software and AI engineering.</li><li>Backend internship experience with PostgreSQL and MongoDB.</li><li>I use Claude Code and Cursor daily and review their output carefully.</li></ul>
+      </div>
+    </section>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head"><span class="eyebrow">03 /</span><h2 id="skills-title">Skills</h2></div>
+      <div class="skill-grid" id="skill-grid"></div>
+    </section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-head"><span class="eyebrow">04 /</span><h2 id="experience-title">Experience</h2></div>
+      <div class="card" id="experience-card"></div>
+    </section>
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="split"><div class="card"><h2 id="education-title">Education</h2><p class="mt"><strong>Madhav Institute of Technology and Science (MITS)</strong></p><p class="muted">Gwalior · B.Tech in Electrical Engineering</p><p>2023 to 2027 (expected) · CGPA 7.28/10</p></div>
+      <div class="card"><h2>Achievements</h2><ul><li>Solved 400+ DSA problems on LeetCode and GeeksforGeeks; 117-day coding streak.</li><li>Led a 6-member team to the college-level round of Smart India Hackathon (SIH) 2025; won a college-level hackathon.</li></ul></div></div>
+    </section>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-head"><span class="eyebrow">05 /</span><h2 id="contact-title">Contact</h2></div>
+      <div class="card"><p>Looking for a 6-month full-time remote AI engineering internship.</p>
+        <div class="actions mt"><a class="btn primary" href="mailto:aryanwork494@gmail.com">aryanwork494@gmail.com</a><button class="btn" id="copy-email" type="button">Copy email</button></div>
+        <div class="socials mt" id="contact-socials"></div>
+      </div>
+    </section>
+  </main>
+  <noscript><div class="wrap card"><strong>Aryan Mishra</strong><p>AI Software Engineer building AI products and backend APIs.</p><p><a href="mailto:aryanwork494@gmail.com">Email</a> · <a href="https://github.com/aryan-494">GitHub</a> · <a href="https://www.linkedin.com/in/aryan494/">LinkedIn</a> · <a href="https://leetcode.com/u/aryan-494/">LeetCode</a></p></div></noscript>
+  <footer><div class="wrap footer-row"><span>© <span id="year"></span> Aryan Mishra</span><span>Built with plain HTML, CSS and JS</span></div></footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script>
+    (() => {
+      'use strict';
+      // Content configuration
+      const config = {
+        email:'aryanwork494@gmail.com',
+        socials:[
+          {name:'GitHub',url:'https://github.com/aryan-494',icon:'github'},
+          {name:'LinkedIn',url:'https://www.linkedin.com/in/aryan494/',icon:'linkedin'},
+          {name:'LeetCode',url:'https://leetcode.com/u/aryan-494/',icon:'leetcode'},
+          {name:'Email',url:'mailto:aryanwork494@gmail.com',icon:'email'}
+        ],
+        projects:[
+          {
+            name:'Assay',subtitle:'Self-Evaluating RAG Platform',featured:true,
+            repo:'https://github.com/aryan-494/assay',demo:null, // TODO: add demo URL when available.
+            stack:['TypeScript','React','Next.js','Node.js','Python','FastAPI','LangGraph','PostgreSQL','pgvector','Redis','Docker','GitHub Actions'],
+            problem:['Answer questions from documents with citations, and refuse questions the documents cannot answer.'],
+            decisions:['A LangGraph RAG agent rewrites queries, runs hybrid search and reranks results before producing cited answers.','The React UI streams tokens with SSE and shows inline citations, a source panel and a live step timeline.','PostgreSQL Row-Level Security isolates tenants. A Postgres job queue supports crash-safe, idempotent ingestion.'],
+            verification:['LLM evals measure retrieval quality (Recall, nDCG) and answer faithfulness with a human-checked LLM judge.','Benchmarks compare chunking, retrieval and reranking settings on quality and cost.','A GitHub Actions eval gate comments metric changes on pull requests and fails the build on regressions.'],
+            flow:'The agent rewrites the query, searches and reranks document results, then streams a cited answer. The UI shows sources and live steps. Evals check retrieval and faithfulness, and the pull request gate reports regressions.'
+          },
+          {
+            name:'NexusSync',subtitle:'Offline-First Collaborative Task System',
+            repo:'https://github.com/aryan-494/Nexussync',demo:'https://nexussync-client.vercel.app/',
+            stack:['Node.js','Express.js','TypeScript','MongoDB','Redis','Socket.IO','React.js','IndexedDB','Docker'],
+            problem:['Keep collaborative tasks consistent when clients work offline and later reconnect.'],
+            decisions:['MongoDB unique indexes on operation UUIDs keep writes idempotent. Retries use exponential backoff with jitter.','Change Streams, Socket.IO and Redis presence support real-time updates.','JWT refresh-token rotation, Zod validation and Docker support the implementation.'],
+            verification:['Load-tested 50 concurrent clients at 185 req/sec with 165 ms p95 latency and zero lost or duplicate writes.','Kept 1 write and rejected 99 duplicate retries.','Reconciled 500 queued offline operations across 20 clients in 4.6 seconds.'],
+            flow:'Clients queue offline operations in IndexedDB and reconcile them after reconnecting. Operation UUIDs prevent duplicate writes. Change Streams and Socket.IO deliver updates, with Redis tracking presence.'
+          }
+        ],
+        skills:[
+          ['AI / LLM',['RAG','LLM Agents','Tool Calling','Structured Output','Prompt Engineering','LangGraph','Embeddings','Reranking','pgvector','LLM Evals','Gemini API']],
+          ['Frontend',['React.js','TypeScript','Next.js','Tailwind CSS','CSS3','HTML5','TanStack Query','Redux Toolkit','SSE Streaming']],
+          ['Backend',['Node.js','Express.js','REST APIs','Zod','JWT Auth','RBAC','WebSockets (Socket.IO)','FastAPI']],
+          ['Databases',['PostgreSQL','SQL','MongoDB','Redis','Indexing','Row-Level Security']],
+          ['Cloud and Tools',['Docker','GitHub Actions','Vercel','Git','Linux','Postman','Jest','Vitest']],
+          ['AI Coding Tools',['Claude Code','Cursor','GitHub Copilot']],
+          ['Languages',['TypeScript','JavaScript','Python','SQL','Java','C++']]
+        ],
+        experience:{company:'HouseFolks',role:'Backend Developer Intern',location:'Remote',dates:'May 2026 to July 2026',points:[
+          'Shipped Node.js and Express.js REST APIs on PostgreSQL and MongoDB; removed full scans using compound indexes and query plan analysis.',
+          'Secured endpoints with schema-based input validation and route protection; tested auth flows and JSON edge cases with Postman.',
+          'Worked in Agile sprints with Git, code reviews and daily progress updates; debugged production issues from logs and API traces.'
+        ]}
+      };
+      const byId = id => document.getElementById(id);
+      function el(tag, text, className) {
+        const node = document.createElement(tag);
+        if (text !== undefined) node.textContent = text;
+        if (className) node.className = className;
+        return node;
+      }
+      function link(text,url,cls) {
+        const a = el('a',text,cls); a.href = url;
+        if (url.startsWith('https://')) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+        return a;
+      }
+      function list(items) {
+        const ul = el('ul'); items.forEach(item => ul.append(el('li',item))); return ul;
+      }
+      function tags(items) {
+        const group = el('div',undefined,'tags'); items.forEach(item => group.append(el('span',item,'tag'))); return group;
+      }
+      const icons = {
+        github:'M9 19c-4 1-4-2-6-2 M15 22v-4c0-1-.3-2-1-2.5 3-.3 6-1.5 6-6a5 5 0 0 0-1.5-3.5c.2-1 .2-2-.3-3-1.4 0-2.6.7-3.4 1.2a12 12 0 0 0-6 0C8 3.7 6.8 3 5.4 3c-.5 1-.5 2-.3 3A5 5 0 0 0 3.6 9.5c0 4.5 3 5.7 6 6-.7.5-1 1.5-1 2.5v4',
+        linkedin:'M4 9v11M4 4v1M9 20V9m0 5c0-7 10-7 10 0v6M2 9h4v11H2z',
+        leetcode:'M14 3 5 12l5 6c2 2 5 3 8 1M10 8l4-4m-4 8h11',
+        email:'M3 5h18v14H3z M3 6l9 7 9-7'
+      };
+      function renderSocials() {
+        ['hero-socials','contact-socials'].forEach(id => config.socials.forEach(s => {
+          const a = link('',s.url,'icon-btn'); a.setAttribute('aria-label',s.name); a.title = s.name;
+          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+          svg.setAttribute('viewBox','0 0 24 24'); svg.setAttribute('aria-hidden','true');
+          const path = document.createElementNS(svg.namespaceURI,'path'); path.setAttribute('d',icons[s.icon]); svg.append(path); a.append(svg); byId(id).append(a);
+        }));
+      }
+      function renderProjects() {
+        config.projects.forEach(p => {
+          const card = el('article',undefined,'card' + (p.featured ? ' featured' : ''));
+          if (p.featured) card.append(el('span','Featured project','label'));
+          const heading = el('div',undefined,'project-heading');
+          heading.append(el('h3',p.name + ': ' + p.subtitle)); card.append(heading,tags(p.stack));
+          const blocks = el('div',undefined,'blocks');
+          [['Problem',p.problem],['Key decisions',p.decisions],['How it was verified',p.verification]].forEach(([title,items]) => {
+            const block = el('div'); block.append(el('h4',title),list(items)); blocks.append(block);
+          });
+          card.append(blocks);
+          const actions = el('div',undefined,'actions'); actions.append(link('Repository',p.repo,'btn'));
+          if (p.demo) actions.append(link('Live demo',p.demo,'btn'));
+          card.append(actions);
+          const details = el('details'); details.append(el('summary','How it works'),el('p',p.flow)); card.append(details);
+          byId('project-list').append(card);
+        });
+      }
+      function renderProfile() {
+        config.skills.forEach(([name,items]) => {
+          const card = el('article',undefined,'card skill-group'); card.append(el('h3',name),tags(items));
+          card.lastChild.classList.add('mt'); byId('skill-grid').append(card);
+        });
+        const e = config.experience, timeline = el('div',undefined,'timeline');
+        timeline.append(el('h3',e.company + ' · ' + e.role),el('p',e.dates + ' · ' + e.location,'muted'),list(e.points));
+        byId('experience-card').append(timeline);
+      }
+      function setTheme(theme,save) {
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#101418' : '#f5f7f7';
+        byId('theme-toggle').setAttribute('aria-label','Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' theme');
+        if (save) { try { localStorage.setItem('portfolio-theme',theme); } catch (_) {} }
+      }
+      function initTheme() {
+        let theme = 'dark';
+        try {
+          const stored = localStorage.getItem('portfolio-theme');
+          if (stored === 'dark' || stored === 'light') theme = stored;
+          else if (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) theme = 'light';
+        } catch (_) {}
+        setTheme(theme,false);
+        byId('theme-toggle').addEventListener('click',() => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark',true));
+      }
+      function initNavigation() {
+        const toggle = byId('menu-toggle'), nav = byId('nav-links');
+        function close() { nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); toggle.setAttribute('aria-label','Open navigation'); }
+        toggle.addEventListener('click',() => {
+          if (nav.classList.contains('open')) close();
+          else { nav.classList.add('open'); toggle.setAttribute('aria-expanded','true'); toggle.setAttribute('aria-label','Close navigation'); }
+        });
+        nav.addEventListener('click',event => { if (event.target.closest('a')) close(); });
+        document.addEventListener('keydown',event => { if (event.key === 'Escape' && nav.classList.contains('open')) { close(); toggle.focus(); } });
+        if ('IntersectionObserver' in window) {
+          const links = [...nav.querySelectorAll('a')];
+          const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+              if (!entry.isIntersecting) return;
+              links.forEach(a => { if (a.hash === '#' + entry.target.id) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current'); });
+            });
+          },{rootMargin:'-15% 0px -60% 0px'});
+          document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
+          if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+            const reveal = new IntersectionObserver(entries => entries.forEach(entry => {
+              if (entry.isIntersecting) { entry.target.classList.add('reveal'); reveal.unobserve(entry.target); }
+            }));
+            document.querySelectorAll('.section').forEach(section => reveal.observe(section));
+          }
+        }
+      }
+      function initCopy() {
+        let timer;
+        function toast(message) {
+          const box = byId('toast'); box.textContent = message; box.hidden = false;
+          clearTimeout(timer); timer = setTimeout(() => { box.hidden = true; },2500);
+        }
+        function fallback() {
+          const area = el('textarea'); area.value = config.email; area.setAttribute('readonly','');
+          area.style.position = 'fixed'; area.style.opacity = '0'; document.body.append(area); area.select();
+          let copied = false;
+          try { copied = document.execCommand('copy'); } catch (_) {} finally { area.remove(); byId('copy-email').focus(); }
+          return copied;
+        }
+        byId('copy-email').addEventListener('click',async () => {
+          try {
+            if (!navigator.clipboard) throw new Error('Clipboard unavailable');
+            await navigator.clipboard.writeText(config.email); toast('Email copied');
+          } catch (_) { toast(fallback() ? 'Email copied' : 'Copy failed. Select the email address to copy it.'); }
+        });
+      }
+      initTheme(); renderSocials(); renderProjects(); renderProfile(); initNavigation(); initCopy();
+      byId('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
